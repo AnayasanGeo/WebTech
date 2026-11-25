@@ -3,11 +3,12 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css">
     <title>Laboratory 6: Build a Student Profile Website</title>
   </head>
   <body>
     <header>
-      <h1>Hello I'm Geo Anaysan</h1>
+      <h1>Hello I'm Geo Anayasan</h1>
       <p>2 year BSIT | Web Technologies | University of the Cordilleras</p>
     </header>
     <nav>
@@ -19,31 +20,80 @@
       </ul>
     </nav>
     <main>
-      <section class="card-container" id="card-profile">
-        <img src="/css-laboratory/student-profile/images/image.png" alt="profile">
-        <h1>About Me</h1>
-        <p>tell me something about yourself</p>
-      </section>
-      <section class="card-container" id="card-skills">
-        <h1>Skills</h1>
-        <ul>
-            <li>skill1</li>
-            <li>skill2</li>
-            <li>skill3</li>
-            <li>skill4</li>
-            <li>skill5</li>
-        </ul>
-      </section>
-      <section class="card-container" id="card-project">
-        <div class="project-container">
-            <div class="project-card">Project1</div>
-            <div class="project-card">Project2</div>
-            <div class="project-card">Project3</div>
+      <section class="card" id="card-profile">
+        <img
+          src="/css-laboratory/student-profile/images/image.png"
+          alt="profile"
+        />
+        <div class="about-me-container">
+          <h2>About Me</h2>
+          <p>
+            I am a 2nd-year BSIT student majoring in Web Technologies at the
+            University of the Cordilleras. I focus on building clean, accessible,
+            and responsive websites using semantic HTML5, modern CSS layouts, and
+            JavaScript. Right now, I am sharpening my frontend logic and using Git
+            and GitHub to track my code and build my portfolio as I work toward
+            becoming a well-rounded web developer.
+          </p>
         </div>
       </section>
-      <form action="">
-        
-      </form>
+
+      <section class="card" id="card-skills">
+        <h2>Skills</h2>
+        <ul>
+          <li>
+            <h3>Semantic HTML5</h3>
+            <p>
+              Structuring web pages cleanly using meaningful tags and
+              understanding basic accessibility (alt text for images, proper
+              heading hierarchy, and form labels).
+            </p>
+          </li>
+
+          <li>
+            <h3>Core CSS & Modern Layouts</h3>
+            <p>
+              Styling elements using the CSS Box Model (margin, border, padding,
+              content)
+            </p>
+          </li>
+
+          <li>
+            <h3>Responsive Design</h3>
+            <p>
+              Making websites look good on phones, tablets, and desktops using
+              media queries, relative units
+            </p>
+          </li>
+
+          <li>
+            <h3>JavaScript Fundamentals</h3>
+            <p>
+              Writing clean logic using variables (let, const), data types,
+              functions, arrays, objects, loops, and conditionals.
+            </p>
+          </li>
+
+          <li>
+            <h3>Git & GitHub Basics</h3>
+            <p>
+              Tracking code changes locally using essential commands (git init,
+              add, commit, status, branch). Pushing projects to GitHub to back
+              up work and build a public portfolio.
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <section class="card" id="card-project">
+        <h2>Projects</h2>
+        <div class="project-container">
+          <div class="project-card">Project1</div>
+          <div class="project-card">Project2</div>
+          <div class="project-card">Project3</div>
+        </div>
+      </section>
+      <form action=""></form>
     </main>
     <footer>&copy Geo Anayasan | 2026</footer>
   </body>

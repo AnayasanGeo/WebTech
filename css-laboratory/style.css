@@ -40,18 +40,23 @@ p {
 
 .card-container {
   display: flex;
-  gap: 8px;
   justify-content: space-between;
+  align-items: stretch;
+  gap: 20px;
+  flex-wrap:wrap;
 }
 
 .card {
+  flex: 1 1 220px;
+  max-width: 300px;
   width: 280px;
-  padding: 15px;
+  padding: 20px;
   margin: 10px;
-  border: 1px solid #cccccc;
+  border: 1px solid #dddddd;
   border-radius: 8px;
   background-color: #eeeeee;
-  align-items: stretch;
+  border-color: white;
+  align-items: center;
 }
 
 .card p {
