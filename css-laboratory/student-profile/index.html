@@ -3,44 +3,47 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css" />
     <title>Laboratory 6: Build a Student Profile Website</title>
   </head>
   <body>
     <header>
-      <h1>Hello I'm Geo Anayasan</h1>
-      <p>2 year BSIT | Web Technologies | University of the Cordilleras</p>
+      <h1>Hello, I'm Geo Anayasan</h1>
+      <p>2nd Year BSIT | Web Technologies | University of the Cordilleras</p>
     </header>
+
     <nav>
       <ul>
-        <li><a href="#">Home</a></li>
-        <li><a href="#">Skills</a></li>
-        <li><a href="#">Projects</a></li>
-        <li><a href="#">Contact</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skill">Skills</a></li>
+        <li><a href="#project">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
       </ul>
     </nav>
+
     <main>
-      <section class="card" id="card-profile">
+      <section class="card" id="about">
         <img
-          src="/css-laboratory/student-profile/images/image.png"
-          alt="profile"
+          src="/css-laboratory/student-profile/images/profile.png"
+          alt="Profile photo of Geo Anayasan"
+          class="profile-img"
         />
         <div class="about-me-container">
           <h2>About Me</h2>
           <p>
             I am a 2nd-year BSIT student majoring in Web Technologies at the
-            University of the Cordilleras. I focus on building clean, accessible,
-            and responsive websites using semantic HTML5, modern CSS layouts, and
-            JavaScript. Right now, I am sharpening my frontend logic and using Git
-            and GitHub to track my code and build my portfolio as I work toward
-            becoming a well-rounded web developer.
+            University of the Cordilleras. I focus on building clean,
+            accessible, and responsive websites using semantic HTML5, modern CSS
+            layouts, and JavaScript. Right now, I am sharpening my frontend
+            logic and using Git and GitHub to track my code and build my
+            portfolio as I work toward becoming a well-rounded web developer.
           </p>
         </div>
       </section>
 
-      <section class="card" id="card-skills">
+      <section class="card" id="skill">
         <h2>Skills</h2>
-        <ul>
+        <ul class="skills-list">
           <li>
             <h3>Semantic HTML5</h3>
             <p>
@@ -49,23 +52,20 @@
               heading hierarchy, and form labels).
             </p>
           </li>
-
           <li>
-            <h3>Core CSS & Modern Layouts</h3>
+            <h3>Core CSS &amp; Modern Layouts</h3>
             <p>
               Styling elements using the CSS Box Model (margin, border, padding,
-              content)
+              content), Flexbox, and CSS Grid.
             </p>
           </li>
-
           <li>
             <h3>Responsive Design</h3>
             <p>
               Making websites look good on phones, tablets, and desktops using
-              media queries, relative units
+              media queries and relative units.
             </p>
           </li>
-
           <li>
             <h3>JavaScript Fundamentals</h3>
             <p>
@@ -73,28 +73,68 @@
               functions, arrays, objects, loops, and conditionals.
             </p>
           </li>
-
           <li>
-            <h3>Git & GitHub Basics</h3>
+            <h3>Git &amp; GitHub Basics</h3>
             <p>
               Tracking code changes locally using essential commands (git init,
-              add, commit, status, branch). Pushing projects to GitHub to back
-              up work and build a public portfolio.
+              add, commit, status, branch) and pushing projects to GitHub.
             </p>
           </li>
         </ul>
       </section>
 
-      <section class="card" id="card-project">
+      <section class="card" id="project">
         <h2>Projects</h2>
         <div class="project-container">
-          <div class="project-card">Project1</div>
-          <div class="project-card">Project2</div>
-          <div class="project-card">Project3</div>
+          <div class="project-card">
+            <img
+              src="/css-laboratory/student-profile/images/portfolio_sample.png"
+              alt="portfolio-img"
+            />
+            <h3>Portfolio Builder</h3>
+            <p>
+              Create a simple static portfolio website and hosting simple live
+              hosting through github.
+            </p>
+          </div>
+          <div class="project-card">
+            <img
+              src="/css-laboratory/student-profile/images/kanban.png"
+              alt="kanban img"
+            />
+            <h3>Kanban App</h3>
+            <p>Minimal application that keep tracks of your to-do list.</p>
+          </div>
+          <div class="project-card">
+            <img src="/css-laboratory/student-profile/images/file_organizer.png" alt="file_organizer">
+            <h3>File Organizer</h3>
+            <p>
+              Quick file organizer, sorting mixed project files like .pdf,
+              .mov, .mp4, and .png on a PC
+            </p>
+          </div>
         </div>
       </section>
-      <form action=""></form>
+
+      <section class="card" id="contact">
+        <h2>Contact Me</h2>
+        <form action="#" method="post">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required />
+
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required />
+
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="4" required></textarea>
+
+          <button type="submit">Send Message</button>
+        </form>
+      </section>
     </main>
-    <footer>&copy Geo Anayasan | 2026</footer>
+
+    <footer>
+      <p>&copy; Geo Anayasan | 2026</p>
+    </footer>
   </body>
 </html>
